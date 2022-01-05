@@ -19,3 +19,8 @@ El motor de plantillas usado es Thymeleaf.
 ### Ejemplo de funcionamiento:
 
 ![Gif de funcionamiento ](https://parzibyte.me/blog/wp-content/uploads/2019/09/Punto-de-venta-con-Spring-Boot-MySQL-y-Bootstrap-4.gif)
+
+
+## Especificación de casos de uso 
+
+![Especificacion de caso de uso ](https://imgur.com/a/G4w5buU)
