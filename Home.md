@@ -23,4 +23,4 @@ El motor de plantillas usado es Thymeleaf.
 
 ## Especificación de casos de uso 
 
-![Especificacion de caso de uso ](https://imgur.com/a/G4w5buU)
+![Especificacion de caso de uso ](https://i.imgur.com/itJ18TQ.png)
