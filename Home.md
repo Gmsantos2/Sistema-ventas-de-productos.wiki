@@ -17,4 +17,5 @@ También he cargado los iconos de FontAwesome y un poco de JavaScript para el me
 El motor de plantillas usado es Thymeleaf.
 
 Ejemplo de funcionamiento:
+
 ![Gif de funcionamiento ](https://parzibyte.me/blog/wp-content/uploads/2019/09/Punto-de-venta-con-Spring-Boot-MySQL-y-Bootstrap-4.gif)
